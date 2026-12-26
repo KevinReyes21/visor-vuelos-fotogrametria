@@ -1,0 +1,127 @@
+/* Base: sin márgenes, toda la pantalla */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+/* Mapa a toda la pantalla */
+#map {
+  height: 100%;
+  width: 100%;
+  background: #111;
+}
+
+/* Buscador, arriba a la izquierda */
+.buscador {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 1000;
+}
+
+.buscador input {
+  width: 260px;
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  backdrop-filter: blur(8px);
+}
+
+.buscador input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Botón de estadísticas, arriba a la derecha */
+#btn-estadisticas {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 1000;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 180, 255, 0.6);
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+
+/* Línea fluorescente azul girando alrededor del botón */
+#btn-estadisticas {
+  box-shadow: 0 0 0 1px rgba(0, 180, 255, 0.4), 0 0 12px rgba(0, 180, 255, 0.35);
+  animation: brillo-azul 2.5s ease-in-out infinite;
+}
+
+@keyframes brillo-azul {
+  0%, 100% { box-shadow: 0 0 0 1px rgba(0, 180, 255, 0.4), 0 0 8px rgba(0, 180, 255, 0.25); }
+  50% { box-shadow: 0 0 0 1px rgba(0, 180, 255, 0.9), 0 0 18px rgba(0, 180, 255, 0.6); }
+}
+
+/* Panel del vuelo, efecto glass humo negro, abajo del buscador */
+.panel-vuelo {
+  position: absolute;
+  top: 64px;
+  left: 14px;
+  z-index: 1000;
+  width: 300px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.panel-vuelo h2 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.panel-vuelo table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.panel-vuelo td {
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.panel-vuelo td:first-child {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* Panel de estadísticas, mismo efecto glass */
+.panel-estadisticas {
+  position: absolute;
+  top: 64px;
+  right: 14px;
+  z-index: 1000;
+  width: 280px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.panel-estadisticas h2 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.panel-estadisticas p {
+  margin: 6px 0;
+  font-size: 14px;
+}

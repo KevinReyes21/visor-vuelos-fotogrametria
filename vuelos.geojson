@@ -1,0 +1,2469 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_01",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.732405,
+              20.971304
+            ],
+            [
+              -89.722796,
+              20.971458
+            ],
+            [
+              -89.722959,
+              20.980484
+            ],
+            [
+              -89.732569,
+              20.98033
+            ],
+            [
+              -89.732405,
+              20.971304
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_02",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.722796,
+              20.971458
+            ],
+            [
+              -89.713187,
+              20.971612
+            ],
+            [
+              -89.71335,
+              20.980637
+            ],
+            [
+              -89.722959,
+              20.980484
+            ],
+            [
+              -89.722796,
+              20.971458
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_03",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "En proceso"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.713187,
+              20.971612
+            ],
+            [
+              -89.703577,
+              20.971764
+            ],
+            [
+              -89.70374,
+              20.98079
+            ],
+            [
+              -89.71335,
+              20.980637
+            ],
+            [
+              -89.713187,
+              20.971612
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_04",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.703577,
+              20.971764
+            ],
+            [
+              -89.693968,
+              20.971917
+            ],
+            [
+              -89.69413,
+              20.980942
+            ],
+            [
+              -89.70374,
+              20.98079
+            ],
+            [
+              -89.703577,
+              20.971764
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_05",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.693968,
+              20.971917
+            ],
+            [
+              -89.684358,
+              20.972068
+            ],
+            [
+              -89.684519,
+              20.981094
+            ],
+            [
+              -89.69413,
+              20.980942
+            ],
+            [
+              -89.693968,
+              20.971917
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_06",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.684358,
+              20.972068
+            ],
+            [
+              -89.674749,
+              20.97222
+            ],
+            [
+              -89.674909,
+              20.981245
+            ],
+            [
+              -89.684519,
+              20.981094
+            ],
+            [
+              -89.684358,
+              20.972068
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_07",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 43.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.674749,
+              20.97222
+            ],
+            [
+              -89.670621,
+              20.972284
+            ],
+            [
+              -89.670781,
+              20.98131
+            ],
+            [
+              -89.674909,
+              20.981245
+            ],
+            [
+              -89.674749,
+              20.97222
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_08",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.732569,
+              20.98033
+            ],
+            [
+              -89.722959,
+              20.980484
+            ],
+            [
+              -89.723123,
+              20.989509
+            ],
+            [
+              -89.732733,
+              20.989355
+            ],
+            [
+              -89.732569,
+              20.98033
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_09",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.722959,
+              20.980484
+            ],
+            [
+              -89.71335,
+              20.980637
+            ],
+            [
+              -89.713513,
+              20.989663
+            ],
+            [
+              -89.723123,
+              20.989509
+            ],
+            [
+              -89.722959,
+              20.980484
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_10",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "En proceso"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.71335,
+              20.980637
+            ],
+            [
+              -89.70374,
+              20.98079
+            ],
+            [
+              -89.703902,
+              20.989816
+            ],
+            [
+              -89.713513,
+              20.989663
+            ],
+            [
+              -89.71335,
+              20.980637
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_11",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.70374,
+              20.98079
+            ],
+            [
+              -89.69413,
+              20.980942
+            ],
+            [
+              -89.694292,
+              20.989968
+            ],
+            [
+              -89.703902,
+              20.989816
+            ],
+            [
+              -89.70374,
+              20.98079
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_12",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.69413,
+              20.980942
+            ],
+            [
+              -89.684519,
+              20.981094
+            ],
+            [
+              -89.684681,
+              20.99012
+            ],
+            [
+              -89.694292,
+              20.989968
+            ],
+            [
+              -89.69413,
+              20.980942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_13",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "En proceso"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.684519,
+              20.981094
+            ],
+            [
+              -89.674909,
+              20.981245
+            ],
+            [
+              -89.67507,
+              20.990271
+            ],
+            [
+              -89.684681,
+              20.99012
+            ],
+            [
+              -89.684519,
+              20.981094
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_14",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 43.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "En proceso"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.674909,
+              20.981245
+            ],
+            [
+              -89.670781,
+              20.98131
+            ],
+            [
+              -89.670942,
+              20.990336
+            ],
+            [
+              -89.67507,
+              20.990271
+            ],
+            [
+              -89.674909,
+              20.981245
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_15",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.732733,
+              20.989355
+            ],
+            [
+              -89.723123,
+              20.989509
+            ],
+            [
+              -89.723287,
+              20.998535
+            ],
+            [
+              -89.732898,
+              20.99838
+            ],
+            [
+              -89.732733,
+              20.989355
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_16",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.723123,
+              20.989509
+            ],
+            [
+              -89.713513,
+              20.989663
+            ],
+            [
+              -89.713676,
+              20.998688
+            ],
+            [
+              -89.723287,
+              20.998535
+            ],
+            [
+              -89.723123,
+              20.989509
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_17",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.713513,
+              20.989663
+            ],
+            [
+              -89.703902,
+              20.989816
+            ],
+            [
+              -89.704065,
+              20.998841
+            ],
+            [
+              -89.713676,
+              20.998688
+            ],
+            [
+              -89.713513,
+              20.989663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_18",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.703902,
+              20.989816
+            ],
+            [
+              -89.694292,
+              20.989968
+            ],
+            [
+              -89.694454,
+              20.998994
+            ],
+            [
+              -89.704065,
+              20.998841
+            ],
+            [
+              -89.703902,
+              20.989816
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_19",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.694292,
+              20.989968
+            ],
+            [
+              -89.684681,
+              20.99012
+            ],
+            [
+              -89.684842,
+              20.999146
+            ],
+            [
+              -89.694454,
+              20.998994
+            ],
+            [
+              -89.694292,
+              20.989968
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_20",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.684681,
+              20.99012
+            ],
+            [
+              -89.67507,
+              20.990271
+            ],
+            [
+              -89.675231,
+              20.999297
+            ],
+            [
+              -89.684842,
+              20.999146
+            ],
+            [
+              -89.684681,
+              20.99012
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_21",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 43.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.67507,
+              20.990271
+            ],
+            [
+              -89.670942,
+              20.990336
+            ],
+            [
+              -89.671103,
+              20.999362
+            ],
+            [
+              -89.675231,
+              20.999297
+            ],
+            [
+              -89.67507,
+              20.990271
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_22",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.732898,
+              20.99838
+            ],
+            [
+              -89.723287,
+              20.998535
+            ],
+            [
+              -89.723451,
+              21.00756
+            ],
+            [
+              -89.733062,
+              21.007406
+            ],
+            [
+              -89.732898,
+              20.99838
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_23",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.723287,
+              20.998535
+            ],
+            [
+              -89.713676,
+              20.998688
+            ],
+            [
+              -89.713839,
+              21.007714
+            ],
+            [
+              -89.723451,
+              21.00756
+            ],
+            [
+              -89.723287,
+              20.998535
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_24",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.713676,
+              20.998688
+            ],
+            [
+              -89.704065,
+              20.998841
+            ],
+            [
+              -89.704227,
+              21.007867
+            ],
+            [
+              -89.713839,
+              21.007714
+            ],
+            [
+              -89.713676,
+              20.998688
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_25",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.704065,
+              20.998841
+            ],
+            [
+              -89.694454,
+              20.998994
+            ],
+            [
+              -89.694616,
+              21.008019
+            ],
+            [
+              -89.704227,
+              21.007867
+            ],
+            [
+              -89.704065,
+              20.998841
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_26",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.694454,
+              20.998994
+            ],
+            [
+              -89.684842,
+              20.999146
+            ],
+            [
+              -89.685004,
+              21.008171
+            ],
+            [
+              -89.694616,
+              21.008019
+            ],
+            [
+              -89.694454,
+              20.998994
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_27",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.684842,
+              20.999146
+            ],
+            [
+              -89.675231,
+              20.999297
+            ],
+            [
+              -89.675392,
+              21.008323
+            ],
+            [
+              -89.685004,
+              21.008171
+            ],
+            [
+              -89.684842,
+              20.999146
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_28",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 43.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.675231,
+              20.999297
+            ],
+            [
+              -89.671103,
+              20.999362
+            ],
+            [
+              -89.671263,
+              21.008388
+            ],
+            [
+              -89.675392,
+              21.008323
+            ],
+            [
+              -89.675231,
+              20.999297
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_29",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.733062,
+              21.007406
+            ],
+            [
+              -89.723451,
+              21.00756
+            ],
+            [
+              -89.723615,
+              21.016585
+            ],
+            [
+              -89.733227,
+              21.016431
+            ],
+            [
+              -89.733062,
+              21.007406
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_30",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.723451,
+              21.00756
+            ],
+            [
+              -89.713839,
+              21.007714
+            ],
+            [
+              -89.714003,
+              21.016739
+            ],
+            [
+              -89.723615,
+              21.016585
+            ],
+            [
+              -89.723451,
+              21.00756
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_31",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.713839,
+              21.007714
+            ],
+            [
+              -89.704227,
+              21.007867
+            ],
+            [
+              -89.70439,
+              21.016892
+            ],
+            [
+              -89.714003,
+              21.016739
+            ],
+            [
+              -89.713839,
+              21.007714
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_32",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.704227,
+              21.007867
+            ],
+            [
+              -89.694616,
+              21.008019
+            ],
+            [
+              -89.694778,
+              21.017045
+            ],
+            [
+              -89.70439,
+              21.016892
+            ],
+            [
+              -89.704227,
+              21.007867
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_33",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.694616,
+              21.008019
+            ],
+            [
+              -89.685004,
+              21.008171
+            ],
+            [
+              -89.685166,
+              21.017197
+            ],
+            [
+              -89.694778,
+              21.017045
+            ],
+            [
+              -89.694616,
+              21.008019
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_34",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.685004,
+              21.008171
+            ],
+            [
+              -89.675392,
+              21.008323
+            ],
+            [
+              -89.675553,
+              21.017348
+            ],
+            [
+              -89.685166,
+              21.017197
+            ],
+            [
+              -89.685004,
+              21.008171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_35",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 43.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.675392,
+              21.008323
+            ],
+            [
+              -89.671263,
+              21.008388
+            ],
+            [
+              -89.671424,
+              21.017413
+            ],
+            [
+              -89.675553,
+              21.017348
+            ],
+            [
+              -89.675392,
+              21.008323
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_36",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.733227,
+              21.016431
+            ],
+            [
+              -89.723615,
+              21.016585
+            ],
+            [
+              -89.723779,
+              21.025611
+            ],
+            [
+              -89.733391,
+              21.025456
+            ],
+            [
+              -89.733227,
+              21.016431
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_37",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.723615,
+              21.016585
+            ],
+            [
+              -89.714003,
+              21.016739
+            ],
+            [
+              -89.714166,
+              21.025764
+            ],
+            [
+              -89.723779,
+              21.025611
+            ],
+            [
+              -89.723615,
+              21.016585
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_38",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.714003,
+              21.016739
+            ],
+            [
+              -89.70439,
+              21.016892
+            ],
+            [
+              -89.704553,
+              21.025918
+            ],
+            [
+              -89.714166,
+              21.025764
+            ],
+            [
+              -89.714003,
+              21.016739
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_39",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.70439,
+              21.016892
+            ],
+            [
+              -89.694778,
+              21.017045
+            ],
+            [
+              -89.69494,
+              21.02607
+            ],
+            [
+              -89.704553,
+              21.025918
+            ],
+            [
+              -89.70439,
+              21.016892
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_40",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.694778,
+              21.017045
+            ],
+            [
+              -89.685166,
+              21.017197
+            ],
+            [
+              -89.685327,
+              21.026223
+            ],
+            [
+              -89.69494,
+              21.02607
+            ],
+            [
+              -89.694778,
+              21.017045
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_41",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.685166,
+              21.017197
+            ],
+            [
+              -89.675553,
+              21.017348
+            ],
+            [
+              -89.675714,
+              21.026374
+            ],
+            [
+              -89.685327,
+              21.026223
+            ],
+            [
+              -89.685166,
+              21.017197
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_42",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 43.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.675553,
+              21.017348
+            ],
+            [
+              -89.671424,
+              21.017413
+            ],
+            [
+              -89.671585,
+              21.026439
+            ],
+            [
+              -89.675714,
+              21.026374
+            ],
+            [
+              -89.675553,
+              21.017348
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_43",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.733391,
+              21.025456
+            ],
+            [
+              -89.723779,
+              21.025611
+            ],
+            [
+              -89.723943,
+              21.034636
+            ],
+            [
+              -89.733556,
+              21.034482
+            ],
+            [
+              -89.733391,
+              21.025456
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_44",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.723779,
+              21.025611
+            ],
+            [
+              -89.714166,
+              21.025764
+            ],
+            [
+              -89.71433,
+              21.03479
+            ],
+            [
+              -89.723943,
+              21.034636
+            ],
+            [
+              -89.723779,
+              21.025611
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_45",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.714166,
+              21.025764
+            ],
+            [
+              -89.704553,
+              21.025918
+            ],
+            [
+              -89.704716,
+              21.034943
+            ],
+            [
+              -89.71433,
+              21.03479
+            ],
+            [
+              -89.714166,
+              21.025764
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_46",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.704553,
+              21.025918
+            ],
+            [
+              -89.69494,
+              21.02607
+            ],
+            [
+              -89.695103,
+              21.035096
+            ],
+            [
+              -89.704716,
+              21.034943
+            ],
+            [
+              -89.704553,
+              21.025918
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_47",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.69494,
+              21.02607
+            ],
+            [
+              -89.685327,
+              21.026223
+            ],
+            [
+              -89.685489,
+              21.035248
+            ],
+            [
+              -89.695103,
+              21.035096
+            ],
+            [
+              -89.69494,
+              21.02607
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_48",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 100.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.685327,
+              21.026223
+            ],
+            [
+              -89.675714,
+              21.026374
+            ],
+            [
+              -89.675875,
+              21.0354
+            ],
+            [
+              -89.685489,
+              21.035248
+            ],
+            [
+              -89.685327,
+              21.026223
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_49",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 43.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.675714,
+              21.026374
+            ],
+            [
+              -89.671585,
+              21.026439
+            ],
+            [
+              -89.671746,
+              21.035465
+            ],
+            [
+              -89.675875,
+              21.0354
+            ],
+            [
+              -89.675714,
+              21.026374
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_50",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 67.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.733556,
+              21.034482
+            ],
+            [
+              -89.723943,
+              21.034636
+            ],
+            [
+              -89.724053,
+              21.040687
+            ],
+            [
+              -89.733667,
+              21.040532
+            ],
+            [
+              -89.733556,
+              21.034482
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_51",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 67.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.723943,
+              21.034636
+            ],
+            [
+              -89.71433,
+              21.03479
+            ],
+            [
+              -89.714439,
+              21.040841
+            ],
+            [
+              -89.724053,
+              21.040687
+            ],
+            [
+              -89.723943,
+              21.034636
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_52",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 67.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Procesado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.71433,
+              21.03479
+            ],
+            [
+              -89.704716,
+              21.034943
+            ],
+            [
+              -89.704825,
+              21.040994
+            ],
+            [
+              -89.714439,
+              21.040841
+            ],
+            [
+              -89.71433,
+              21.03479
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_53",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 67.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "En proceso"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.704716,
+              21.034943
+            ],
+            [
+              -89.695103,
+              21.035096
+            ],
+            [
+              -89.695212,
+              21.041147
+            ],
+            [
+              -89.704825,
+              21.040994
+            ],
+            [
+              -89.704716,
+              21.034943
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_54",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 67.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.695103,
+              21.035096
+            ],
+            [
+              -89.685489,
+              21.035248
+            ],
+            [
+              -89.685598,
+              21.041299
+            ],
+            [
+              -89.695212,
+              21.041147
+            ],
+            [
+              -89.695103,
+              21.035096
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_55",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 67.0,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.685489,
+              21.035248
+            ],
+            [
+              -89.675875,
+              21.0354
+            ],
+            [
+              -89.675984,
+              21.041451
+            ],
+            [
+              -89.685598,
+              21.041299
+            ],
+            [
+              -89.685489,
+              21.035248
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MALLA_CAU_56",
+        "fecha": "",
+        "lugar": "Ciudad Caucel, Mérida",
+        "area_ha": 28.8,
+        "altura_m": 60,
+        "gsd_cm": 1.6,
+        "traslape_lon": "80%",
+        "traslape_lat": "70%",
+        "fotos": 0,
+        "dron": "Dron ejemplo",
+        "camara": "Cámara ejemplo 20 MP",
+        "estado": "Faltante"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.675875,
+              21.0354
+            ],
+            [
+              -89.671746,
+              21.035465
+            ],
+            [
+              -89.671854,
+              21.041516
+            ],
+            [
+              -89.675984,
+              21.041451
+            ],
+            [
+              -89.675875,
+              21.0354
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

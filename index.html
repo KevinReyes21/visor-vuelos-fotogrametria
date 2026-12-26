@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visor de vuelos fotogramétricos</title>
+
+  <!-- Estilos de Leaflet, la librería del mapa -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <!-- Tus estilos, en styles.css -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Mapa a toda la pantalla -->
+  <div id="map"></div>
+
+  <!-- Buscador, arriba a la izquierda -->
+  <div class="buscador">
+    <input id="buscar-vuelo" type="text" placeholder="Buscar vuelo, ej. VUELO_01">
+  </div>
+
+  <!-- Botón de estadísticas, arriba a la derecha -->
+  <button id="btn-estadisticas" type="button">Estadísticas generales</button>
+
+  <!-- Panel del vuelo, abajo del buscador, oculto hasta seleccionar un vuelo -->
+  <div id="panel-vuelo" class="panel-vuelo" hidden>
+    <h2 id="vuelo-titulo">Vuelo</h2>
+    <table>
+      <tr><td>Fecha</td><td id="vuelo-fecha">—</td></tr>
+      <tr><td>Lugar</td><td id="vuelo-lugar">—</td></tr>
+      <tr><td>Área</td><td id="vuelo-area">—</td></tr>
+      <tr><td>Altura</td><td id="vuelo-altura">—</td></tr>
+      <tr><td>GSD</td><td id="vuelo-gsd">—</td></tr>
+      <tr><td>Traslape</td><td id="vuelo-traslape">—</td></tr>
+      <tr><td>Fotos</td><td id="vuelo-fotos">—</td></tr>
+      <tr><td>Dron</td><td id="vuelo-dron">—</td></tr>
+      <tr><td>Estado</td><td id="vuelo-estado">—</td></tr>
+    </table>
+  </div>
+
+  <!-- Panel de estadísticas, oculto hasta picar el botón -->
+  <div id="panel-estadisticas" class="panel-estadisticas" hidden>
+    <h2>Estadísticas generales</h2>
+    <p>Procesados: <span id="stat-procesados">0</span></p>
+    <p>En proceso: <span id="stat-proceso">0</span></p>
+    <p>Faltantes: <span id="stat-faltantes">0</span></p>
+    <canvas id="grafica-pastel"></canvas>
+  </div>
+
+  <!-- Leaflet, la librería del mapa -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Tu lógica, en main.js -->
+  <script src="main.js"></script>
+</body>
+</html>
